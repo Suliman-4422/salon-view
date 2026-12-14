@@ -38,3 +38,8 @@
   .web .login-hero h1{font-size:1.6rem}
   .web dialog{max-width:calc(100vw - 16px)}
 }
+
+.web-qr{width:min(260px,70vw);margin:14px auto;padding:12px;background:#fff;border-radius:10px}.web-qr svg{display:block;width:100%;height:auto}
+.web-ready{margin:4px 0 14px;font-weight:600}
+.web #vw-conn [hidden]{display:none!important}
+.web .login-card.setup .meta .btn{color:#fff;opacity:.9}
