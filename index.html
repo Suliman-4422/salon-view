@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; font-src 'self'; script-src 'self' 'wasm-unsafe-eval'; connect-src 'self' https://*.aliyuncs.com; frame-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<title>بيانات المحل</title>
+<meta name="color-scheme" content="light dark">
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="app.css">
+<link rel="stylesheet" href="web.css">
+<script src="theme.js"></script>
+</head>
+<body>
+<div class="app">
+  <header class="titlebar">
+    <div class="tb-app"><span class="mark" id="brand-mark" data-keep-lang>ت</span><b id="brand-name" data-keep-lang>نظام الصالون</b></div>
+    <div class="tb-title" id="tb-title"></div>
+    <div class="tb-tools" id="tb-tools"></div>
+    <div class="tb-ctrl">
+      <button tabindex="-1" title="تصغير" data-win="min"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M6 12h12"/></svg></button>
+      <button tabindex="-1" title="تكبير" data-win="max"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="6.5" y="6.5" width="11" height="11" rx="1"/></svg></button>
+      <button tabindex="-1" title="إغلاق" class="close" data-win="close"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M7 7l10 10M17 7 7 17"/></svg></button>
+    </div>
+  </header>
+
+  <div class="login" id="login" hidden></div>
+
+  <section class="ribbon" id="ribbon" aria-label="الأوامر">
+    <div class="rb-tabs" id="rb-tabs" role="tablist"></div>
+    <div class="rb-body" id="rb-body"></div>
+  </section>
+
+  <div class="body" id="body">
+    <aside class="side" id="side" aria-label="المستكشف">
+      <div class="side-h"><span>المستكشف</span><span class="num" id="side-date"></span></div>
+      <nav class="nav" id="nav"></nav>
+    </aside>
+    <div class="workspace">
+      <div class="doc-tabs" id="doc-tabs" role="tablist"></div>
+      <div class="view" id="view"><main class="page" id="page"></main></div>
+    </div>
+  </div>
+
+  <footer class="statusbar" id="statusbar"></footer>
+</div>
+
+<dialog id="dlg"></dialog>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="sql-wasm-browser.js"></script>
+<script src="engine.js"></script>
+<script src="i18n.js"></script>
+<script src="i18n-en.js"></script>
+<script src="print.js"></script>
+<script src="app.js"></script>
+<script src="views.js"></script>
+<script src="zatca.js"></script>
+<script src="cloud.js"></script>
+<script src="viewer.js"></script>
+<script src="web-ui.js"></script>
+<script src="dev.js"></script>
+<script src="pos.js"></script>
+</body>
+</html>

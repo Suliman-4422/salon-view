@@ -1,0 +1,40 @@
+/* The owner's phone page: the program's screens in a browser */
+.web .tb-ctrl,.web [data-act="support"],.web [data-act="updates"],.web [data-act="backup"],.web [data-act="opendata"],.web [data-act="imgrep"],.web #pv-img{display:none!important}
+.web .titlebar{-webkit-app-region:no-drag}
+.web-menu-btn,.web-scrim{display:none}
+
+/* phone and small tablet: menu button + explorer drawer instead of the ribbon, wrapping status bar */
+@media (max-width:900px){
+  .web body{font-size:15px}
+  .web .titlebar{height:48px;padding-top:env(safe-area-inset-top);box-sizing:content-box}
+  .web .tb-app{padding:0 6px;gap:6px;flex:1;min-width:0}
+  .web .tb-app b{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .web .tb-tools{padding:0 8px;gap:6px}
+  .web .tb-clock,.web .tb-user{display:none}
+  .web .tb-btn{height:34px;padding:0 10px}
+  .web-menu-btn{all:unset;display:grid;place-items:center;width:40px;height:40px;border-radius:9px;color:var(--text);cursor:pointer;flex:none}
+  .web-menu-btn svg{width:22px;height:22px}
+  .web-menu-btn:focus-visible{outline:2px solid var(--text)}
+  .app.locked ~ .web-scrim,.app.locked .web-menu-btn{display:none!important}
+  .web .ribbon{display:none}
+  .web .side{top:calc(48px + env(safe-area-inset-top));bottom:0;width:min(300px,84vw);padding-bottom:calc(16px + env(safe-area-inset-bottom))}
+  .web .nav a{padding:9px 10px;font-size:.95rem}
+  .web.web-menu .web-scrim,.web-menu .web-scrim{display:block;position:fixed;inset:0;z-index:29;background:rgba(0,0,0,.35)}
+  .web .doc-tabs{height:38px}
+  .web .doc-tab{height:32px}
+  .web .page{padding:0 10px 20px}
+  .web .head{flex-wrap:wrap;margin:0 -10px 12px;padding:8px 10px;gap:8px}
+  .web .head h1{font-size:1.1rem}
+  .web .head .actions{flex-wrap:wrap;flex:1 1 100%;justify-content:flex-start}
+  .web .temp-band{font-size:.8rem;font-weight:500;padding:8px 10px;margin-bottom:10px}
+  .web .statusbar{height:auto;min-height:30px;flex-wrap:wrap;row-gap:0;padding-bottom:env(safe-area-inset-bottom);font-size:.78rem}
+  .web .statusbar > span{padding:5px 8px}
+  .web .statusbar > span:first-child,.web .statusbar .grow{display:none}
+  .web .statusbar > span:nth-child(2){display:none}
+  .web .statusbar .btn.sm{height:26px!important}
+  .web .login{padding:12px}
+  .web .login-card{border-radius:12px}
+  .web .login-hero{padding:20px 18px;gap:12px}
+  .web .login-hero h1{font-size:1.6rem}
+  .web dialog{max-width:calc(100vw - 16px)}
+}
